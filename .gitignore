@@ -1,0 +1,6 @@
+*.pem
+*.ppk
+.env
+wp-config.php
+src/latest.tar.gz
+src/wordpress/wp-content/uploads/
